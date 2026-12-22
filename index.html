@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammad Fajril Ramdhani | Cyber Security</title>
+<meta name="description" content="Portofolio Mohammad Fajril Ramdhani, lulusan Teknik Informatika yang berfokus pada cyber security.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="splash" aria-hidden="true"><p class="mono">HALLO</p><p>Welcome to JILLS</p><h2>Porto site</h2></div>
+
+<header class="nav">
+<a class="logo mono" href="#home">Jills//Porto</a>
+<nav aria-label="Navigasi utama">
+    <a href="#home" class="on">Home</a><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+<div class="hero-l">
+    <p class="mono live"><i></i> Terbuka untuk kerja</p>
+    <h1>Cyber<br><span>Security</span></h1>
+    <p class="who">Mohammad Fajril Ramdhani</p>
+    <p class="role mono">&gt;  <b id="typed"></b><span class="caret"></span></p>
+    <p class="lead">Frontend Engineer & Cybersecurity Enthusiast with a focus on Secure Web Development, UI/UX, and Application Security. <!-- TODO: ganti dengan ringkasan Anda --></p>
+    <ul class="chips"><li>Nmap</li><li>Burp Suite</li><li>Wazuh</li><li>Wireshark</li></ul>
+    <div class="btns"><a class="btn solid" href="#portfolio">Lihat proyek</a><a class="btn" href="Assets/cv.pdf">Unduh CV</a></div>
+    <p class="mono hint">&gt; terbuka untuk magang &amp; kerja penuh waktu</p>
+</div>
+<div class="lan" id="lan">
+    <svg class="rope" aria-hidden="true" width="1" height="1"><path/><path/><path/><circle class="hook" r="6"/></svg>
+    <div class="idc" id="idc" tabindex="0" role="group" aria-label="Kartu identitas Mohammad Fajril Ramdhani. Tarik untuk mengayunkan, atau tekan Enter.">
+    <span class="clip"></span>
+    <div class="slot"></div>
+    <div class="ph"><img src="Assets/foto.png" alt="Foto Mohammad Fajril Ramdhani" onerror="this.remove()"><span>MF</span></div>
+      <p class="nm">Mohammad Fajril R.</p><p class="mono rl">cyber security // Teknik Informatika</p>
+    </div>
+    <p class="mono tip">tarik kartunya</p>
+</div>
+</section>
+
+<section id="about" class="about reveal">
+<div class="about-l">
+    <p class="mono eyebrow">tentang saya</p>
+    <h2 class="big">Mohammad<br>Fajril<br>Ramdhani</h2>
+    <p>Lulusan Teknik Informatika, Universitas Nusa Putra. Saya mendalami jaringan, sistem operasi, dan pemrograman, lalu mengarahkan latihan ke keamanan siber lewat lab pribadi dan platform latihan. <!-- TODO: sesuaikan --></p>
+    <p class="quote mono">“Menemukan celah dulu, supaya tim bisa menutupnya.”</p>
+    <div class="btns"><a class="btn solid" href="Assets/cv.pdf">Unduh CV</a><a class="btn" href="#portfolio">Lihat proyek</a></div>
+</div>
+<div class="circle"><img src="Assets/foto.png" alt="" onerror="this.remove()"><span>MF</span></div>
+<div class="stats">
+    <div class="card"><b data-count="3">0</b><span>Proyek</span></div>
+    <div class="card"><b data-count="0">0</b><span>Sertifikasi <!-- TODO: isi jumlah di data-count --></span></div>
+    <div class="card"><b data-count="10">0</b><span>Tools dikuasai</span></div>
+</div>
+</section>
+
+<section id="portfolio" class="port reveal">
+<h2 class="center">Portfolio Showcase</h2>
+<p class="center sub">Proyek, sertifikasi, dan tools yang saya gunakan.</p>
+<div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-t="p1">Proyek</button>
+    <button role="tab" aria-selected="false" data-t="p2">Sertifikat</button>
+    <button role="tab" aria-selected="false" data-t="p3">Tech Stack</button>
+</div>
+<div class="panel grid" id="p1">
+    <article class="card pj"><h3>Deteksi citra asli vs buatan AI</h3><p>Skripsi: klasifikasi dengan EfficientNetB0 dan transfer learning untuk membedakan foto asli dari gambar generatif AI.</p><ul class="chips"><li>Wireshark</li><li>TensorFlow</li></ul><a href="#">Lihat detail →</a></article>
+    <article class="card pj"><h3>[Home lab SIEM dengan Wazuh]</h3><p>Jelaskan tujuan lab, serangan yang disimulasikan, dan apa yang berhasil terdeteksi.</p><ul class="chips"><li>Wazuh</li><li>Linux</li></ul><a href="#">Lihat detail →</a></article>
+    <article class="card pj"><h3>[Writeup CTF / pentest lab]</h3><p>Ringkas celah, langkah eksploitasi di lab, dampak, dan rekomendasi perbaikan.</p><ul class="chips"><li>Nmap</li><li>Burp Suite</li></ul><a href="#">Lihat detail →</a></article>
+</div>
+<div class="panel grid" id="p2" hidden>
+    <article class="card cert"><div class="img mono">[gambar sertifikat]</div><h3>[Nama sertifikasi]</h3><p class="mono">[Penerbit] · [Tahun]</p></article>
+    <article class="card cert"><div class="img mono">[gambar sertifikat]</div><h3>[Nama sertifikasi]</h3><p class="mono">[Penerbit] · [Tahun]</p></article>
+    <article class="card cert"><div class="img mono">[gambar sertifikat]</div><h3>[Nama sertifikasi]</h3><p class="mono">[Penerbit] · [Tahun]</p></article>
+</div>
+<div class="panel tiles" id="p3" hidden>
+    <div class="card"><b class="mono">Nm</b>Nmap</div><div class="card"><b class="mono">Bp</b>Burp Suite</div><div class="card"><b class="mono">Mf</b>Metasploit</div><div class="card"><b class="mono">Wz</b>Wazuh</div><div class="card"><b class="mono">Ws</b>Wireshark</div>
+    <div class="card"><b class="mono">Lx</b>Linux</div><div class="card"><b class="mono">Py</b>wireshhark</div><div class="card"><b class="mono">Sh</b>Bash</div><div class="card"><b class="mono">Sq</b>SQL</div><div class="card"><b class="mono">Tf</b>TensorFlow</div>
+</div>
+</section>
+
+<section id="contact" class="contact reveal">
+<div class="card form">
+    <h2>Hubungi Saya</h2>
+    <p class="sub">Kirim pesan jika Anda ingin berdiskusi tentang peluang kerja, magang, atau kolaborasi.</p>
+    <form id="f">
+    <label>Nama<input name="n" required autocomplete="name"></label>
+    <label>Email<input name="e" type="email" required autocomplete="email"></label>
+    <label>Pesan<textarea name="m" rows="4" required></textarea></label>
+    <button class="btn solid" type="submit">Kirim pesan</button>
+    </form>
+</div>
+<div class="card side">
+    <h3>Terhubung dengan saya</h3>
+    <a class="row" href="fajrilyoshiki@gmail.com">Email</a>
+    <a class="row" href="https://www.linkedin.com/in/mohammad-fajril-ramdhani-99b140338/">LinkedIn</a>
+    <a class="row" href="https://github.com/fajril000?tab=repositories">GitHub</a>
+    <a class="row" href="https://tryhackme.com/p/fajril.ramadhani_ti22">TryHackMe</a>
+    <p class="mono note">Semua aktivitas keamanan dilakukan di lab atau dengan izin tertulis.</p>
+</div>
+</section>
+</main>
+<footer class="foot mono">© 2026 Mohammad Fajril Ramdhani</footer>
+<script src="script.js"></script>
+<script src="lanyard.js"></script>
+</body>
+</html>
